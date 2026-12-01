@@ -1,0 +1,10 @@
+{
+  "multipart": [
+    { "when": { "facing": "north" }, "apply": { "model": "sculkdreams:block/pump" } },
+    { "when": { "facing": "south" }, "apply": { "model": "sculkdreams:block/pump", "y": 180 } },
+    { "when": { "facing": "east" }, "apply": { "model": "sculkdreams:block/pump", "y": 90 } },
+    { "when": { "facing": "west" }, "apply": { "model": "sculkdreams:block/pump", "y": 270 } },
+    { "when": { "facing": "up" }, "apply": { "model": "sculkdreams:block/pump", "x": 270 } },
+    { "when": { "facing": "down" }, "apply": { "model": "sculkdreams:block/pump", "x": 90 } }
+  ]
+}

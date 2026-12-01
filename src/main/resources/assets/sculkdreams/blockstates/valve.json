@@ -1,0 +1,10 @@
+{
+  "multipart": [
+    { "when": { "axis": "y", "inverted": "false" }, "apply": { "model": "sculkdreams:block/valve" } },
+    { "when": { "axis": "y", "inverted": "true" }, "apply": { "model": "sculkdreams:block/valve_inverted" } },
+    { "when": { "axis": "x", "inverted": "false" }, "apply": { "model": "sculkdreams:block/valve", "x": 90, "y": 90 } },
+    { "when": { "axis": "x", "inverted": "true" }, "apply": { "model": "sculkdreams:block/valve_inverted", "x": 90, "y": 90 } },
+    { "when": { "axis": "z", "inverted": "false" }, "apply": { "model": "sculkdreams:block/valve", "x": 90 } },
+    { "when": { "axis": "z", "inverted": "true" }, "apply": { "model": "sculkdreams:block/valve_inverted", "x": 90 } }
+  ]
+}

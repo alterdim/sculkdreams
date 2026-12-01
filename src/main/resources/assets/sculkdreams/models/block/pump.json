@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "sculkdreams:block/pump_side",
+    "down": "sculkdreams:block/pump_side",
+    "up": "sculkdreams:block/pump_side",
+    "north": "sculkdreams:block/pump_front",
+    "south": "sculkdreams:block/pump_back",
+    "east": "sculkdreams:block/pump_side",
+    "west": "sculkdreams:block/pump_side"
+  }
+}

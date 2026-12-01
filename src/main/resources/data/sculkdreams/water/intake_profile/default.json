@@ -1,0 +1,11 @@
+{
+  "composition": {
+    "ppm": { "solids": 120.0, "ions": 250.0, "organics": 30.0, "microbes": 150.0, "metals": 2.0, "gas": 12.0 },
+    "ph": 7.4,
+    "temp_c": 15.0
+  },
+  "weather": {
+    "rain": { "solids": 1.5, "organics": 1.2, "microbes": 1.3 },
+    "thunder": { "solids": 2.5, "organics": 1.5, "microbes": 1.6 }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "biomes": ["#minecraft:is_ocean", "#minecraft:is_beach"],
+  "composition": {
+    "ppm": { "solids": 40.0, "ions": 35000.0, "organics": 10.0, "microbes": 80.0, "metals": 4.0, "gas": 10.0 },
+    "ph": 8.1,
+    "temp_c": 14.0
+  },
+  "weather": {
+    "rain": { "solids": 1.2 },
+    "thunder": { "solids": 2.0 }
+  }
+}

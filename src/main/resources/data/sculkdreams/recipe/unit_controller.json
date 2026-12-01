@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "sculkdreams:unit_casing",
+    "R": "minecraft:redstone",
+    "Q": "minecraft:comparator"
+  },
+  "pattern": [
+    "CRC",
+    "RQR",
+    "CRC"
+  ],
+  "result": {
+    "id": "sculkdreams:unit_controller"
+  }
+}

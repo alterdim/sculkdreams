@@ -1,0 +1,14 @@
+{
+  "values": [
+    "sculkdreams:pipe",
+    "sculkdreams:tank",
+    "sculkdreams:intake",
+    "sculkdreams:drain",
+    "sculkdreams:pump",
+    "sculkdreams:valve",
+    "sculkdreams:port",
+    "sculkdreams:instrument",
+    "sculkdreams:unit_casing",
+    "sculkdreams:unit_controller"
+  ]
+}

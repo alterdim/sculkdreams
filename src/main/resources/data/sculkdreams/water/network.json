@@ -1,0 +1,6 @@
+{
+  "pipe_volume_mb": 250.0,
+  "tank_capacity_mb": 1600000.0,
+  "pump_rate_mb_per_second": 1000.0,
+  "port_capacity_mb": 4000.0
+}

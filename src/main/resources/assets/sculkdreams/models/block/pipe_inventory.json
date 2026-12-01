@@ -1,0 +1,22 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "sculkdreams:block/pipe",
+    "side": "sculkdreams:block/pipe",
+    "end": "sculkdreams:block/pipe_end"
+  },
+  "elements": [
+    {
+      "from": [5, 5, 0],
+      "to": [11, 11, 16],
+      "faces": {
+        "down": { "texture": "#side" },
+        "up": { "texture": "#side" },
+        "east": { "texture": "#side" },
+        "west": { "texture": "#side" },
+        "north": { "texture": "#end" },
+        "south": { "texture": "#end" }
+      }
+    }
+  ]
+}

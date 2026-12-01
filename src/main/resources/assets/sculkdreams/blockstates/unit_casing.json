@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "formed=false": { "model": "sculkdreams:block/unit_casing" },
+    "formed=true": { "model": "sculkdreams:block/unit_casing_formed" }
+  }
+}

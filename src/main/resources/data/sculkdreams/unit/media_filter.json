@@ -1,0 +1,9 @@
+{
+  "base_flow_mb_per_second": 2000.0,
+  "backwash_flow_mb_per_second": 1000.0,
+  "solids_removal": 0.95,
+  "clog_threshold": 0.8,
+  "solids_removal_at_full_clog": 0.2,
+  "solids_capacity_mb_ppm_per_interior_block": 40000000.0,
+  "backwash_carry_ppm": 20000.0
+}

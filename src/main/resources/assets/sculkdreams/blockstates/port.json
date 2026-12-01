@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "formed=false": { "model": "sculkdreams:block/port" },
+    "formed=true": { "model": "sculkdreams:block/port_formed" }
+  }
+}

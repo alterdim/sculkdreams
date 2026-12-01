@@ -1,0 +1,81 @@
+.sd-root {
+  background: built-in(ui-mc:RECT);
+  padding-all: 6;
+  gap-all: 3;
+  min-width: 200;
+}
+
+.sd-row {
+  flex-direction: row;
+  align-items: center;
+  gap-all: 4;
+}
+
+.sd-row text-field {
+  flex: 1;
+}
+
+.sd-caption {
+  min-width: 84;
+  flex-shrink: 0;
+}
+
+.sd-row .sd-value {
+  flex: 1;
+}
+
+.sd-row .sd-composition {
+  flex: 1;
+}
+
+.sd-title {
+  horizontal-align: center;
+  margin-bottom: 2;
+}
+
+.sd-gauge {
+  flex-direction: row;
+  align-items: center;
+  gap-all: 4;
+}
+
+.sd-gauge-label {
+  width: 58;
+}
+
+.sd-gauge-bar {
+  flex: 1;
+  height: 13;
+}
+
+.sd-gauge-bar .__progress-bar_bar-container__ {
+  padding-all: 2;
+}
+
+.sd-gauge-bar .__progress-bar_bar__ {
+  background: rect(#ff3a8fd0);
+}
+
+.sd-composition {
+  background: built-in(ui-mc:BORDER);
+  padding-all: 4;
+  gap-all: 1;
+  min-width: 170;
+}
+
+.sd-summary {
+  margin-top: 2;
+}
+
+.sd-slots {
+  flex-direction: row;
+  gap-all: 1;
+}
+
+.sd-hud {
+  background: built-in(ui-mc:RECT_BLACK);
+  padding-all: 4;
+  gap-all: 1;
+  margin-all: 6;
+  align-self: flex-start;
+}

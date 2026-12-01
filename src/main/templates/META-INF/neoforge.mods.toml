@@ -34,3 +34,10 @@ Example mod description.
     versionRange="${minecraft_version_range}"
     ordering="NONE"
     side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="ldlib2"
+    type="required"
+    versionRange="[${ldlib2_version},)"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "L": "minecraft:lever",
+    "P": "sculkdreams:pipe",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    " L ",
+    "PIP"
+  ],
+  "result": {
+    "id": "sculkdreams:valve"
+  }
+}

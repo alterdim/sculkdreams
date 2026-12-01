@@ -1,0 +1,12 @@
+{
+  "biomes": ["#minecraft:is_river"],
+  "composition": {
+    "ppm": { "solids": 180.0, "ions": 150.0, "organics": 25.0, "microbes": 200.0, "metals": 1.0, "gas": 14.0 },
+    "ph": 7.6,
+    "temp_c": 12.0
+  },
+  "weather": {
+    "rain": { "solids": 2.0, "organics": 1.3, "microbes": 1.4 },
+    "thunder": { "solids": 3.5, "organics": 1.6, "microbes": 1.8 }
+  }
+}

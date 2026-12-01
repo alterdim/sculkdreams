@@ -1,0 +1,7 @@
+{
+  "steps": 16,
+  "min_ppm": 0.01,
+  "max_ppm": 10000.0,
+  "ph_step": 0.5,
+  "temp_step_c": 5.0
+}

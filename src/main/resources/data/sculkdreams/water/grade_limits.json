@@ -1,0 +1,12 @@
+{
+  "grades": [
+    { "grade": 1, "max_ppm": { "solids": 500.0, "ions": 2000.0, "organics": 200.0, "microbes": 1000.0, "metals": 50.0, "gas": 200.0, "oxidant": 50.0, "endotoxin": 100.0 } },
+    { "grade": 2, "max_ppm": { "solids": 100.0, "ions": 1000.0, "organics": 100.0, "microbes": 300.0, "metals": 20.0, "gas": 100.0, "oxidant": 20.0, "endotoxin": 50.0 } },
+    { "grade": 3, "max_ppm": { "solids": 20.0, "ions": 500.0, "organics": 40.0, "microbes": 100.0, "metals": 5.0, "gas": 50.0, "oxidant": 10.0, "endotoxin": 20.0 } },
+    { "grade": 4, "max_ppm": { "solids": 5.0, "ions": 150.0, "organics": 10.0, "microbes": 10.0, "metals": 1.0, "gas": 20.0, "oxidant": 4.0, "endotoxin": 5.0 } },
+    { "grade": 5, "max_ppm": { "solids": 1.0, "ions": 30.0, "organics": 2.0, "microbes": 1.0, "metals": 0.2, "gas": 5.0, "oxidant": 1.0, "endotoxin": 1.0 } },
+    { "grade": 6, "max_ppm": { "solids": 0.2, "ions": 5.0, "organics": 0.5, "microbes": 0.1, "metals": 0.05, "gas": 1.0, "oxidant": 0.2, "endotoxin": 0.2 } },
+    { "grade": 7, "max_ppm": { "solids": 0.05, "ions": 0.5, "organics": 0.1, "microbes": 0.01, "metals": 0.01, "gas": 0.2, "oxidant": 0.05, "endotoxin": 0.05 } },
+    { "grade": 8, "max_ppm": { "solids": 0.01, "ions": 0.05, "organics": 0.02, "microbes": 0.0, "metals": 0.0, "gas": 0.05, "oxidant": 0.01, "endotoxin": 0.01 } }
+  ]
+}
